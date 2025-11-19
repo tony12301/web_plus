@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tony 鄭諺又｜Front-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="/index.html" class="brand">
+          <span class="brand-mark"></span>
+          <span class="brand-text">Tony_website</span>
+        </a>
+        <button class="nav-toggle" aria-label="切換選單">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">聯絡方式</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Front-End Developer</p>
+          <h1 class="hero-title">
+            Hi, I'm Tony
+            <span class="hero-title-accent">鄭諺又</span>
+          </h1>
+          <p class="hero-subtitle">
+            專注於打造流暢、易維護、具備良好使用者體驗的前端介面。擅長使用
+            <strong>JavaScript / HTML / CSS</strong>，從設計稿到可上線作品都能獨立完成。
+          </p>
+          <div class="hero-meta">
+            <span>📍 Taiwan</span>
+            <span>🎯 尋找前端工程師職缺</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">查看作品集</a>
+            <a href="#contact" class="btn btn-outline">聯絡我</a>
+          </div>
+          <div class="hero-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive UI</span>
+            <span class="tag">Canvas Game</span>
+            <span class="tag">Front-End Architecture</span>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <div class="hero-card glass-card">
+            <div class="hero-photo-wrap">
+              <img src="img/profile.jpg" alt="鄭諺又 個人照片" class="hero-photo">
+            </div>
+            <div class="hero-card-body">
+              <p class="hero-role-label">目前專注領域</p>
+              <p id="code-display" class="typing-text"></p>
+              <div class="hero-chip-row">
+                <span class="chip">前端開發</span>
+                <span class="chip">互動式網頁</span>
+                <span class="chip">個人 Side Project</span>
+              </div>
+            </div>
+            
+          </div>
+          
+  
+        </aside>
+        <!-- Weather Widget -->
+        
+        
+          <div class="weather-card glass-card"  id="weatherCard">  
+              <div class="weather-section">
+                <h3 class="section-title" style="margin-bottom:10px;">📍 今日天氣</h3>
+                  <p id="weatherLocation" class="section-description"></p>
+                  <p id="weatherTemp" class="section-description"></p>
+                  <p id="weatherDesc" class="section-description"></p>
+                  <p id="weatherRain" class="section-description"></p>
+              </div>
+          </div>
+
+          <div class="daily-quote-box glass-card">
+                <p class="quote-title">✨ 今日一句話</p>
+                <p id="dailyQuote" class="quote-text">載入中…</p>
+          </div>
+       
+            
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">ABOUT</p>
+          <h2 class="section-title">關於我</h2>
+          <p class="section-description">
+            我是一位重視使用者體驗與程式碼品質的前端工程師，喜歡把複雜需求拆解成清晰的畫面與結構。
+            從互動小遊戲到資訊展示網站，都能獨立完成規劃、切版與前端邏輯實作。
+          </p>
+        </header>
+
+        <div class="about-layout">
+          <div class="about-card">
+            <h3>開發風格</h3>
+            <p>
+              習慣事先規劃資料結構與元件拆分，再開始撰寫程式碼。重視
+              <strong>可讀性、可維護性</strong>，並盡量保持邏輯簡潔。
+              在專案中會主動思考使用者操作流程，調整動線與提示，讓畫面不只好看，更好用。
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>技能與工具</h3>
+            <ul class="skills-list">
+              <li><span>語言與前端：</span>JavaScript、HTML5、CSS3、Canvas</li>
+              <li><span>版本控制：</span>Git、GitHub</li>
+              <li><span>開發工具：</span>VS Code、Chrome DevTools</li>
+              <li><span>版面與設計：</span>RWD、Flexbox、Grid、基本 UI/UX 觀念</li>
+              <li><span>其他：</span>ES6 模組化、狀態管理思維、非同步處理</li>
+            </ul>
+          </div>
+
+          <div class="about-card glass-card">
+            <h3 class="about-title">個人創作方向</h3>
+            <ul class="about-list">
+                <li>🎮 小型前端互動遊戲開發</li>
+                <li>🛠️ 前端功能模組實作</li>
+                <li>📹 旅行、生活短影音創作</li>
+                <li>🎨 UI/UX 設計風格練習 重構</li>
+                <li>📦 個人開源小工具製作</li>
+                <li>🧩 持續迭代個人品牌網站</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">WORKS</p>
+          <h2 class="section-title">作品集</h2>
+          <p class="section-description">
+            以下是幾個代表性的前端練習與 Side Project，涵蓋互動遊戲、邏輯實作以及套件整合。
+          </p>
+        </header>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          
+          <article class="portfolio-item">
+            <div class="portfolio-thumb">
+              <img src="img/project/project4.jpg" alt="JavaScript 套件寶典預覽畫面">
+            </div>
+            <div class="portfolio-body">
+              <h3 class="portfolio-title">JavaScript 套件寶典</h3>
+              <p class="portfolio-meta">套件整合 • 動畫與圖表 • 實用模組</p>
+              <p class="portfolio-description">
+                彙整多種常見的 JavaScript 套件示例，包含圖表、動畫與表單驗證等，練習第三方套件的整合與版面設計。
+              </p>
+              <div class="portfolio-tags">
+                <span class="tag">Chart</span>
+                <span class="tag">Animation</span>
+                <span class="tag">UI Components</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://tony12301.github.io/20241030_41041224/" target="_blank" class="btn btn-sm btn-primary">🔗 專案連結</a>
+                <a href="project4-details.html" class="btn btn-sm btn-outline">詳細介紹</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="portfolio-item">
+            <div class="portfolio-thumb">
+              <img src="img/project/project2.jpg" alt="卡牌配對遊戲預覽畫面">
+            </div>
+            <div class="portfolio-body">
+              <h3 class="portfolio-title">卡牌配對遊戲</h3>
+              <p class="portfolio-meta">記憶配對 • 動畫效果 • 計時與步數</p>
+              <p class="portfolio-description">
+                以卡片翻轉與配對為核心的記憶遊戲，實作洗牌演算法、翻牌狀態控制與完成判定邏輯。
+              </p>
+              <div class="portfolio-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">CSS Animation</span>
+                <span class="tag">Game UX</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://tony12301.github.io/20240925_41041224/" target="_blank" class="btn btn-sm btn-primary">🔗 專案連結</a>
+                <a href="project2-details.html" class="btn btn-sm btn-outline">詳細介紹</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-item">
+            <div class="portfolio-thumb">
+              <img src="img/project/project3.jpg" alt="打磚塊遊戲預覽畫面">
+            </div>
+            <div class="portfolio-body">
+              <h3 class="portfolio-title">打磚塊遊戲</h3>
+              <p class="portfolio-meta">Canvas • 碰撞判定 • 關卡設計</p>
+              <p class="portfolio-description">
+                使用 HTML5 Canvas 實作的打磚塊遊戲，透過座標運算與碰撞檢測練習遊戲邏輯與性能優化思維。
+              </p>
+              <div class="portfolio-tags">
+                <span class="tag">Canvas</span>
+                <span class="tag">Game Logic</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://tony12301.github.io/20241023_41041224/" target="_blank" class="btn btn-sm btn-primary">🔗 專案連結</a>
+                <a href="project3-details.html" class="btn btn-sm btn-outline">詳細介紹</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+           <article class="portfolio-item">
+            <div class="portfolio-thumb">
+              <img src="img/project/project1.jpg" alt="猜拳遊戲預覽畫面">
+            </div>
+            <div class="portfolio-body">
+              <h3 class="portfolio-title">猜拳遊戲</h3>
+              <p class="portfolio-meta">JavaScript • DOM 操作 • 基本遊戲邏輯</p>
+              <p class="portfolio-description">
+                互動式猜拳小遊戲，練習事件監聽、隨機結果與即時畫面更新，包含基本的勝負判定與計分。
+              </p>
+              <div class="portfolio-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">DOM</span>
+                <span class="tag">RWD</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://tony12301.github.io/20240918_41041224/" target="_blank" class="btn btn-sm btn-primary">🔗 專案連結</a>
+                <a href="project1-details.html" class="btn btn-sm btn-outline">詳細介紹</a>
+              </div>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">CONTACT</p>
+          <h2 class="section-title">與我聯繫</h2>
+          <p class="section-description">
+            如果你正在尋找前端工程師，或對我的作品有興趣，歡迎透過社群聯絡我。
+          </p>
+        </header>
+
+        
+
+          <div class="contact-info">
+            <div class="contact-block">
+              <h3>聯絡方式</h3>
+              <ul>
+
+                <h4>📧 Email：<a href="mailto:zhengyo1230@gmail.com">zhengyo1230@gmail.com</a></h4>
+                <h4>📱 Phone：<a href="tel:+886966312309">+886 966312309</a></h4>
+              </ul>
+            </div>
+            <div class="contact-block">
+              <h3>社群與程式碼</h3>
+              <div class="social-links-row">
+                <a href="https://www.youtube.com/channel/UCEvdbLabJ4Y0_g3DTyTRY8A" target="_blank">YouTube</a>
+                <a href="https://github.com/zhengyo1230" target="_blank">GitHub</a>
+                <a href="https://www.instagram.com/tony.1230/" target="_blank">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-main">
+        <p class="footer-name">Tony </p>
+        <p class="footer-role">Front-End Developer</p>
+      </div>
+      <div class="footer-meta">
+        <p>© 2025 Tony_website. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/typing.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

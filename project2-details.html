@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>記憶卡片配對遊戲 - 專案介紹</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/project.css">
+</head>
+
+<body>
+  <!-- Navbar（沿用主站） -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-mark"></div>
+          <div class="brand-text">Tony_website</div>
+        </a>
+
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+        </ul>
+
+        <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Project Section -->
+  <section class="section">
+    <div class="container">
+      <div class="project-header">
+        <h1 class="section-title">記憶卡片配對遊戲 – 專案介紹</h1>
+        <p class="section-description">
+          使用 HTML、CSS 與 JavaScript 開發的記憶配對遊戲，透過翻牌找出相同圖案，考驗玩家的記憶力與觀察力。
+        </p>
+      </div>
+
+      <div class="glass-card" style="padding: 24px;">
+        <!-- 概述 -->
+        <div class="project-block">
+          <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+          <p class="section-description">
+            玩家透過翻開卡片，記住圖案位置，並配對出相同的卡片。遊戲設計輕量但節奏明快，適合作為前端互動專案練習。
+          </p>
+        </div>
+
+        <!-- 主要功能 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">主要功能</h2>
+          <ul class="project-list">
+            <li>卡片翻轉動畫效果</li>
+            <li>卡片位置隨機排列</li>
+            <li>計時與步數統計</li>
+            <li>遊戲完成判定與重新開始功能</li>
+          </ul>
+        </div>
+
+        <!-- 技術實現 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">技術實現</h2>
+          <ul class="project-list">
+            <li>使用 HTML5 語意化標籤與 Grid / Flexbox 佈局建立卡片網格</li>
+            <li>透過 CSS3 transform、transition 實現 3D 翻牌效果，並加入 RWD</li>
+            <li>使用 JavaScript ES6+ 搭配 Fisher-Yates 洗牌演算法打亂卡片順序</li>
+            <li>運用事件委派提升效能，集中處理翻牌邏輯與點擊事件</li>
+            <li>以 localStorage 紀錄最佳成績或歷史數據</li>
+            <li>設計遊戲狀態管理（未翻牌、已翻牌、配對成功、鎖定中等）與錯誤處理</li>
+          </ul>
+        </div>
+
+        <!-- 遊戲展示 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">遊戲展示</h2>
+
+          <div class="video-card" style="margin-top: 20px;">
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/_CYlNJV9Ohw?si=ebKr45OhFhe-dNv_"
+                      title="YouTube video player"
+                      allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/20240925_41041224"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+          </div>
+        </div>
+
+        <!-- 開發心得 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">開發心得</h2>
+          <p class="section-description" style="line-height: 1.8;">
+            透過這個專案，我深入練習了陣列處理與 DOM 事件的配合，特別是在卡片翻轉、配對判斷與遊戲重置流程上。
+            同時也加強了我對 CSS3 動畫與 JavaScript 計時器的運用，學會如何在互動體驗與程式結構之間取得平衡。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer（沿用主站） -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Tony</p>
+      <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+  </footer>
+</body>
+</html>

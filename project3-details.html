@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>打磚塊遊戲 - 專案介紹</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/project.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-mark"></div>
+          <div class="brand-text">Tony_website</div>
+        </a>
+
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+        </ul>
+
+        <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Project Section -->
+  <section class="section">
+    <div class="container">
+      <div class="project-header">
+        <h1 class="section-title">打磚塊遊戲 – 專案介紹</h1>
+        <p class="section-description">
+          使用 HTML5 Canvas、CSS 與 JavaScript 實作的經典打磚塊遊戲，透過控制擋板反彈球體，擊碎上方磚塊，考驗操作與反應能力。
+        </p>
+      </div>
+
+      <div class="glass-card" style="padding: 24px;">
+        <!-- 概述 -->
+        <div class="project-block">
+          <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+          <p class="section-description">
+            遊戲核心玩法為控制底部擋板，反彈球體來擊中磚塊。包含計分、生命值、多關卡與難度遞增，完整模擬經典打磚塊遊戲體驗。
+          </p>
+        </div>
+
+        <!-- 主要功能 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">主要功能</h2>
+          <ul class="project-list">
+            <li>滑鼠或鍵盤控制擋板移動</li>
+            <li>球體與磚塊、牆壁、擋板的碰撞檢測</li>
+            <li>計分與生命值系統</li>
+            <li>多關卡設計與難度遞增機制</li>
+          </ul>
+        </div>
+
+        <!-- 技術實現 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">技術實現</h2>
+          <ul class="project-list">
+            <li>使用 HTML5 Canvas API 進行畫面繪製，搭配雙緩衝技術提升繪圖效能</li>
+            <li>CSS3 Flexbox / Grid 佈局整體 UI，並利用 media queries 完成響應式設計</li>
+            <li>以 JavaScript ES6+ 建立簡單遊戲物理引擎，處理動量、彈性碰撞等邏輯</li>
+            <li>使用 requestAnimationFrame 控制遊戲主迴圈，搭配時間步長修正幀率波動</li>
+            <li>實作遊戲狀態管理（開始、暫停、結束、關卡切換）與本地高分紀錄（localStorage）</li>
+            <li>採用模組化架構與發布訂閱模式，將渲染、邏輯與輸入解耦，提升可維護性</li>
+          </ul>
+        </div>
+
+        <!-- 遊戲展示 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">遊戲展示</h2>
+
+          <div class="video-card" style="margin-top: 20px;">
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/-gB9usmKFHA?si=oFz1PukXyjKppoog"
+                      title="YouTube video player"
+                      allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/20241023_41041224"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+          </div>
+        </div>
+
+        <!-- 開發心得 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">開發心得</h2>
+          <p class="section-description" style="line-height: 1.8;">
+            這個專案讓我實際體驗遊戲開發流程，從畫面渲染、物理碰撞到效能優化都有接觸。
+            在處理球體軌跡與多物件碰撞時遇到不少問題，也因此更理解 Canvas 繪圖與遊戲迴圈的本質。
+            同時，也培養了我在複雜邏輯中拆解問題、分模組處理的能力。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Tony</p>
+      <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+  </footer>
+</body>
+</html>

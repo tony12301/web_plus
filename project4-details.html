@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript 套件寶典 - 專案介紹</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/project.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-mark"></div>
+          <div class="brand-text">Tony_website</div>
+        </a>
+
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+        </ul>
+
+        <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Project Section -->
+  <section class="section">
+    <div class="container">
+      <div class="project-header">
+        <h1 class="section-title">JavaScript 套件寶典 – 專案介紹</h1>
+        <p class="section-description">
+          這是一個整合多種常用 JavaScript 前端套件的示範網站，涵蓋動畫、表單驗證、日期處理與數據視覺化等實務場景。
+        </p>
+      </div>
+
+      <div class="glass-card" style="padding: 24px;">
+        <!-- 概述 -->
+        <div class="project-block">
+          <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+          <p class="section-description">
+            專案將多個常見前端套件集中於同一平台展示，透過實際範例示範各套件的用途與最佳實踐，
+            幫助開發者快速理解何時該使用哪種工具，以及如何整合到實際專案中。
+          </p>
+        </div>
+
+        <!-- 主要功能 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">主要功能</h2>
+          <ul class="project-list">
+            <li>使用 Chart.js 呈現折線圖、柱狀圖、圓餅圖等數據視覺化</li>
+            <li>透過 Formik / Yup 實作表單驗證與錯誤提示</li>
+            <li>使用 GSAP 建立流暢、細膩的動畫效果</li>
+            <li>運用 Moment.js 處理日期時間的格式化與運算</li>
+          </ul>
+        </div>
+
+        <!-- 技術實現 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">技術實現</h2>
+          <ul class="project-list">
+            <li>以 Chart.js 建立多種圖表類型並設定客製化樣式與互動效果</li>
+            <li>結合 Formik 與 Yup，實現表單欄位驗證、錯誤訊息顯示與送出流程控制</li>
+            <li>使用 GSAP 為頁面元件添加進場、滑動與 hover 動畫，增強互動感</li>
+            <li>透過 Moment.js 處理複雜日期邏輯，如區間計算、格式轉換等</li>
+            <li>套用模組化架構，將各套件示例拆分為獨立模組，提升可維護性與可重用性</li>
+          </ul>
+        </div>
+
+        <!-- 專案展示 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">專案展示</h2>
+
+          <div class="video-card" style="margin-top: 20px;">
+            <div class="video-wrapper">
+              <iframe src="https://www.youtube.com/embed/bvrRs2FGhjs?si=mQLUxZXZk_AbvYzN"
+                      title="YouTube video player"
+                      allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/20241030_41041224"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+          </div>
+        </div>
+
+        <!-- 開發心得 -->
+        <div class="project-block" style="margin-top: 40px;">
+          <h2 class="section-title">開發心得</h2>
+          <p class="section-description" style="line-height: 1.8;">
+            透過這個專案，我實際練習了如何選擇合適的前端套件並整合到同一個平台中，對各工具的優缺點也有更深的體會。
+            在處理數據視覺化與表單驗證時，學會了如何兼顧使用者體驗與程式碼維護性，也更熟悉第三方套件的整合模式。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Tony</p>
+      <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+  </footer>
+</body>
+</html>
