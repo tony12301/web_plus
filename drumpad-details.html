@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drumpad 混音遊戲 - 專案介紹</title>
+
+    <!-- 主站樣式 -->
+    <link rel="stylesheet" href="/css/project.css">
+    <!-- 專案頁專用補充樣式 -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar（沿用主站） -->
+<header class="site-header">
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-mark"></div>
+                <div class="brand-text">Tony_website</div>
+            </a>
+
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+            </ul>
+
+            <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+
+<!-- ======= Project Header ======= -->
+<section class="section">
+    <div class="container">
+        <div class="project-header">
+            <h1 class="section-title">Drumpad 混音遊戲 – 專案介紹</h1>
+            <p class="section-description">
+                使用技術：JavaScript、HTML/CSS、GitHub 。
+            </p>
+        </div>
+
+        <!-- ======= Project Content Card ======= -->
+        <div class="glass-card" style="padding: 24px;">
+
+            <!-- 1. 專案概述 -->
+            <div class="project-block">
+                <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+                <p class="section-description">
+                    Drumpad 混音遊戲是一款基於模仿混音盤的節奏練習混音小工具，玩家可以透過按鍵觸發不同的音效，體驗混音創作的樂趣。
+                    上傳自己的音效檔案及MP3，並使用按鍵來控制音效的播放，讓使用者能夠自由創作屬於自己的音樂節奏。
+                </p>
+            </div>
+
+            <!-- 2. 主要功能 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">主要功能</h2>
+                <ul class="project-list">
+                    <li>可上傳音效檔案（如 MP3）</li>
+                    <li>透過鍵盤按鍵觸發不同音效</li>
+                    <li>控制音效播放與混音效果</li>
+                    <li>自由創作個人音樂節奏</li>
+                </ul>
+            </div>
+
+            <!-- 3. 技術實現 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">技術實現</h2>
+                <ul class="project-list">
+                        <li>採用原生 JavaScript 搭配 Web Audio API 實作混音系統與音訊處理</li>
+                        <li>建立 Gain、BiquadFilter 等音訊節點，實作低頻、中頻、高頻 EQ 控制</li>
+                        <li>使用 AudioContext + BufferSource 播放音效 Pad 與雙音軌 Deck（A/B）</li>
+                        <li>支援使用者自訂音效上傳，並可覆蓋預設音效庫</li>
+                        <li>使用 AnalyserNode 實作即時音軌波形視覺化（Canvas 動態繪製）</li>
+                        <li>採用鍵盤事件與按鍵數據綁定，支援快速觸發 Pad 效果</li>
+                        <li>音軌播放支援播放速度調整（0.5x ~ 1.5x）以達到 DJ pitch 效果</li>
+                        <li>整體 UI 使用 CSS 客製化霓虹 Cyberpunk 風格，增添互動體驗</li>
+                        <li>模組化 JavaScript 程式碼結構，拆分音效系統、音軌系統與視覺化邏輯</li>
+                </ul>
+            </div>
+
+            <!-- 4. 功能展示 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">功能展示</h2>
+
+                <div class="video-card" style="margin-top: 20px;">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/cDNL05OulYE?si=OgRxJt4zFcoEHtp_" 
+                        title="YouTube video player" 
+                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/drumpad_plus"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+          </div>
+            <!-- 5. 開發心得 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">開發心得</h2>
+                <p class="section-description" style="line-height: 1.8;">
+                    在開發這個 DrumPad 專案的過程中，我真正體會到「即時音訊」和一般前端開發完全不一樣。
+                    它對 延遲、事件反應速度、以及 音訊節點的串接方式 都非常敏感，因此在實作中遇到了許多意想不到的挑戰，也促使我更深入理解 Web Audio API 的底層原理。
+                    一開始我只是想做一個能按按鍵播放音效的 DrumPad，但當功能逐漸增加後，我發現整個系統需要一套更清晰的模組架構。
+                    於是我重構了程式，把：<br>
+                    · Pad 系統（音效觸發）<br>
+                    · 音軌系統（Deck A / Deck B）<br>
+                    · EQ / Filter（BiquadFilter）<br>
+                    · 視覺化（AnalyserNode + Canvas）<br>
+                    · UI 操作邏輯<br>
+                    分開處理，讓每個模組都能獨立維護，也讓整個工具在執行時更穩定。<br>
+                    在 UI 設計上，我也希望它不只是功能齊全，而是能呈現 實際演奏的爽感。因此我加入了：
+                    按鍵點亮動畫
+                    Cyberpunk 視覺風格
+                    波形即時動態渲染
+                    音量推桿、速度滑桿、Pad 列表
+                    讓整體的互動感更接近一個真正的 DJ Controller。
+                    這個專案讓我學會了如何在前端環境下處理複雜的音訊流程，也提升了我對使用者體驗設計的敏感度。
+                    未來我希望能將這個 DrumPad 擴展成一個更完整的線上混音平台，讓更多人能透過瀏覽器輕鬆創作音樂。
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ======= Footer（沿用主站） ======= -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p class="footer-name">Tony</p>
+        <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+</footer>
+
+</body>
+</html>

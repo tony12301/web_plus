@@ -197,7 +197,7 @@ body {
 .hero-title-accent {
   display: inline-block;
   margin-left: 6px;
-  background: linear-gradient(120deg, #a7f3d0, #22c55e, #38bdf8);
+  background: linear-gradient(120deg, #c5f1dd, #b1f0c8, #b1ddf0);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
