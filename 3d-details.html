@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D stl 模型展示 - 專案介紹</title>
+
+    <!-- 主站樣式 -->
+    <link rel="stylesheet" href="/css/project.css">
+    <!-- 專案頁專用補充樣式 -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar（沿用主站） -->
+<header class="site-header">
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-mark"></div>
+                <div class="brand-text">Tony_website</div>
+            </a>
+
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+            </ul>
+
+            <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+
+<!-- ======= Project Header ======= -->
+<section class="section">
+    <div class="container">
+        <div class="project-header">
+            <h1 class="section-title">3D stl 模型展示 – 專案介紹</h1>
+            <p class="section-description">
+                使用技術：JavaScript、Three.js、HTML/CSS、GitHub 。
+            </p>
+        </div>
+
+        <!-- ======= Project Content Card ======= -->
+        <div class="glass-card" style="padding: 24px;">
+
+            <!-- 1. 專案概述 -->
+            <div class="project-block">
+                <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+                <p class="section-description">
+                    3D stl模型展示是一款能載入、瀏覽、裁切、簡化、分析 3D 模型的工具。
+                    前端完全以 JavaScript + Three.js 製作，並整合 BVH 加速、模型簡化、材質控制、裁切平面等進階功能。
+                </p>
+            </div>
+
+            <!-- 2. 主要功能 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">主要功能</h2>
+                <ul class="project-list">
+                    <li>可上傳.stl檔案</li>
+                    <li>選轉、查看模型</li>
+                    <li>裁切、簡化模型</li>
+                    <li>分析 3D 模型</li>
+                </ul>
+            </div>
+
+            <!-- 3. 技術實現 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">技術實現</h2>
+                <ul class="project-list">
+                        <li>採用 JavaScript 與 Three.js 建構完整 3D 模型瀏覽與編輯功能</li>
+                        <li>使用 STLLoader 載入 3D 模型，並整合 SimplifyModifier 進行即時模型簡化</li>
+                        <li>導入 three-mesh-bvh 建立 BVH 加速結構，大幅提升碰撞偵測與 Raycaster 性能</li>
+                        <li>支援 Clipping Planes 模型剖切與 PlaneHelper 可視化，提升模型分析能力</li>
+                        <li>搭配 OrbitControls、Raycaster 與視覺化指示線，提供直覺式 3D 操作與互動</li>
+                        <li>利用 JavaScript ES Modules 模組化管理程式，提高可讀性與維護性</li>
+                        <li>介面採用 lil-gui 製作動態控制面板，並以 CSS 客製化風格提升使用體驗</li>
+                </ul>
+            </div>
+
+            <!-- 4. 功能展示 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">功能展示</h2>
+
+                <div class="video-card" style="margin-top: 20px;">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/e5AAmvJnmqY?si=T0i_x2eGvnXgQIJ1" 
+                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/3D-project"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+          </div>
+            <!-- 5. 開發心得 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">開發心得</h2>
+                <p class="section-description" style="line-height: 1.8;">
+                    透過協作開發3D stl模型展示這個專案，我實際應用 JavaScript 的事件處理、狀態管理與 DOM 操作技巧。
+                    過程中也訓練了 操作介面設計能力，尤其是如何透過互動回饋提升使用者體驗。
+                    在開發過程中，我深入了解了 Three.js 的各種功能與應用，特別是在模型載入、渲染優化與使用者互動方面。
+                    透過實作 BVH 加速結構與模型簡化功能，我學會了如何提升大型 3D 模型的效能表現，確保使用者在瀏覽與編輯時能有流暢的體驗。
+                    此外，我也加強了對 3D 幾何學與空間概念的理解，這對於實現精確的模型裁切與分析功能非常重要。
+                    這個專案不僅提升了我的前端開發技能，也讓我對 3D 技術有了更深入的認識，為未來的專案奠定了堅實的基礎。
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ======= Footer（沿用主站） ======= -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p class="footer-name">Tony</p>
+        <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+</footer>
+
+</body>
+</html>

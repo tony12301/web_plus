@@ -1,0 +1,154 @@
+<!doctype html>
+
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYMtrack 健身訓練紀錄系統 - 專案介紹</title>
+
+
+<!-- 主站樣式 -->
+<link rel="stylesheet" href="/css/project.css">
+<!-- 專案頁專用補充樣式 -->
+<link rel="stylesheet" href="/css/style.css">
+
+
+</head>
+
+<body>
+
+<!-- Navbar（沿用主站） -->
+
+<header class="site-header">
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-mark"></div>
+                <div class="brand-text">Tony_website</div>
+            </a>
+
+
+        <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+        </ul>
+
+        <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+
+</header>
+
+<!-- ======= Project Header ======= -->
+
+<section class="section">
+    <div class="container">
+        <div class="project-header">
+            <h1 class="section-title">GYMtrack 健身訓練紀錄系統 – 專案介紹</h1>
+            <p class="section-description">
+                使用技術：Vue.js、JavaScript、Firebase、Firestore（NoSQL）、Git / GitHub、Vite。
+            </p>
+        </div>
+    <!-- ======= Project Content Card ======= -->
+    <div class="glass-card" style="padding: 24px;">
+
+        <!-- 1. 專案概述 -->
+        <div class="project-block">
+            <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+            <p class="section-description">
+                GYMtrack 是一款以「實際健身使用情境」為核心設計的訓練紀錄系統，
+                讓使用者能快速記錄每日訓練部位、訓練動作、重量，並依日期回顧歷史訓練表現。
+                專案採用前後端分離架構，前端以 Vue.js 建構互動介面，後端使用 Firebase Firestore 作為雲端資料庫，
+                專注在操作流暢度、資料即時同步與長期使用的可維護性。
+                並佈署專案至Netlify，確保使用者能穩定存取與操作。
+            </p>
+        </div>
+
+        <!-- 2. 主要功能 -->
+        <div class="project-block" style="margin-top: 40px;">
+            <h2 class="section-title">主要功能</h2>
+            <ul class="project-list">
+                <li>建立與管理每日健身訓練紀錄（訓練部位、訓練動作、重量）</li>
+                <li>自動依時間排序訓練紀錄，快速回顧歷史訓練內容</li>
+                <li>支援新增、編輯、刪除訓練項目</li>
+                <li>資料即時同步至雲端，避免本地資料遺失</li>
+                <li>簡潔直覺的操作流程，降低健身途中記錄成本</li>
+            </ul>
+        </div>
+
+        <!-- 3. 技術實現 -->
+        <div class="project-block" style="margin-top: 40px;">
+            <h2 class="section-title">技術實現</h2>
+            <ul class="project-list">
+                <li>前端使用 Vue.js建構元件化介面與狀態管理</li>
+                <li>以 Vite 作為開發與打包工具，提升開發效率與建置速度</li>
+                <li>使用 Firebase Firestore（NoSQL）設計訓練紀錄資料結構</li>
+                <li>透過 Firebase SDK 實作新增、查詢、刪除與即時同步資料</li>
+                <li>使用 Timestamp 記錄訓練時間，確保資料排序與時間一致性</li>
+                <li>專案採 ES Modules 模組化結構，提升可讀性與維護性</li>
+                <li>使用 Git 進行版本控制，並透過 GitHub 管理專案歷史紀錄</li>
+            </ul>
+        </div>
+
+        <!-- 4. 功能展示 -->
+        <div class="project-block" style="margin-top: 40px;">
+            <h2 class="section-title">功能展示</h2>
+
+            <div class="video-card" style="margin-top: 20px;">
+                <div class="video-wrapper">
+                    
+                    <iframe width="560" height="315"
+                        src="https://www.youtube.com/embed/VIDEO_ID"
+                        title="GYMtrack 功能展示" frameborder="0" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="https://github.com/tony12301/gymtrack"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看源代碼
+            </a>
+        </div>
+
+        <!-- 5. 開發心得 -->
+        <div class="project-block" style="margin-top: 40px;">
+            <h2 class="section-title">開發心得</h2>
+            <p class="section-description" style="line-height: 1.8;">
+                GYMtrack 是一個高度貼近我個人健身習慣的實用型專案，
+                在開發過程中，我不只著重於功能實作，也反覆思考「實際使用時是否順手」。
+                在手機上使用是否方便快速記錄，介面是否簡潔明瞭，這些都是我優化的重點。
+                
+                透過此專案，我更熟悉 Vue.js 的元件拆分與狀態管理方式，
+                並實際操作 Firebase Firestore 的資料結構設計與非同步流程處理。
+                在處理訓練紀錄的新增、排序與刪除時，也加深了我對資料一致性與錯誤處理的理解。
+                
+                這個專案讓我體會到，好的工具不一定複雜，而是能在正確的時間點提供剛好的功能。
+                GYMtrack 不僅強化了我的前端工程實力，也成為我日常健身中真正會使用的產品原型。
+            </p>
+        </div>
+
+    </div>
+</div>
+```
+
+</section>
+
+<!-- ======= Footer（沿用主站） ======= -->
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p class="footer-name">Tony</p>
+        <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+</footer>
+
+</body>
+</html>

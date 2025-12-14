@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oCAN線上批量模板創作器 - 專案介紹</title>
+
+    <!-- 主站樣式 -->
+    <link rel="stylesheet" href="/css/project.css">
+    <!-- 專案頁專用補充樣式 -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar（沿用主站） -->
+<header class="site-header">
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-mark"></div>
+                <div class="brand-text">Tony_website</div>
+            </a>
+
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="index.html#home">首頁</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">關於我</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#portfolio">作品集</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">聯絡方式</a></li>
+            </ul>
+
+            <button class="nav-toggle" onclick="document.querySelector('.nav-list').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+
+<!-- ======= Project Header ======= -->
+<section class="section">
+    <div class="container">
+        <div class="project-header">
+            <h1 class="section-title">oCAN線上批量模板創作器 – 專案介紹</h1>
+            <p class="section-description">
+                使用技術：Python、JavaScript、HTML/CSS、Flask、MongoDB、GitHub 批量模板生成的文件自動化平台。
+            </p>
+        </div>
+
+        <!-- ======= Project Content Card ======= -->
+        <div class="glass-card" style="padding: 24px;">
+
+            <!-- 1. 專案概述 -->
+            <div class="project-block">
+                <h2 class="section-title" style="margin-bottom: 10px;">專案概述</h2>
+                <p class="section-description">
+                    oCAN 是一個線上批量模板創作器，允許用戶通過上傳數據文件和選擇模板，自動生成大量個性化文件，提升工作效率。
+                </p>
+            </div>
+
+            <!-- 2. 主要功能 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">主要功能</h2>
+                <ul class="project-list">
+                    <li>用戶可上傳數據文件</li>
+                    <li>拖曳、修改模板進行批量生成</li>
+                    <li>自動生成批量文件，減少人工操作時間</li>
+                    <li>自動化信箱通知功能、專屬文件流水號</li>
+                </ul>
+            </div>
+
+            <!-- 3. 技術實現 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">技術實現</h2>
+                <ul class="project-list">
+                    <li>前端使用Bootstrap、Font Awesome、SweetAlert2、jQuery、AJAX等框架技術進行頁面功能實現</li>
+                    <li>使用 Flask 作為後端框架，搭配 MongoDB 數據庫管理</li>
+                    <li>JavaScript ES6 語法</li>
+                    <li>視覺化最大程度簡化操作流程</li>
+                    <li>mail 自動化通知系統</li>
+                    <li>模組化邏輯管理與錯誤處理機制</li>
+                </ul>
+            </div>
+
+            <!-- 4. 功能展示 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">功能展示</h2>
+
+                <div class="video-card" style="margin-top: 20px;">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/YvFeGP0B4IY?si=jxLHrFZL77hpZLT4&amp;controls=0" 
+                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+            <a href="public/oCAN.pdf:"
+               target="_blank"
+               class="btn btn-primary">
+              📂 查看報告書
+            </a>
+          </div>
+            <!-- 5. 開發心得 -->
+            <div class="project-block" style="margin-top: 40px;">
+                <h2 class="section-title">開發心得</h2>
+                <p class="section-description" style="line-height: 1.8;">
+                    透過協作開發這個oCAN線上批量模板創作器，因在團隊中我主要負責網站前端介面的實作與互動設計，包括檔案上傳及編輯介面的開發。所以我實現了使用者可以上傳模板背景圖片與對應的 Excel 資料檔，並透過直覺的 UI 來調整文字的位置和樣式等功能。
+                    為了達成這些互動，我運用了 jQuery UI 提供的拖曳元件，讓使用者能直接在圖片上拖動文字；
+                    同時利用 AJAX 來與後端溝通，在不重新載入頁面的情況下即時預覽填入資料後的證書效果。整體前端介面著重在操作的即時性與所見即所得，使用者體驗因此更加流暢</p>
+                <p class="section-description" style="line-height: 1.8; margin-top: 16px;">
+                    除了前端之外，我也參與了後端部分的開發工作，尤其專注於會員系統與模板資料儲存邏輯的實現。幫忙 Flask 框架撰寫了登入與註冊相關的 API，建立起基本的會員驗證與權限控管功能。
+                    資料庫方面，套論後採用了 MongoDB 來設計會員與模板的資料結構：例如，每位使用者的模板都會有一個專屬的專案編號 (project_id) 作為識別，並在資料庫中記錄模板中各項文字的樣式設定（字體、字號、顏色等）以及 Excel 欄位與模板文字的映射關係。
+                    透過這樣的資料設計，可以方便地將上傳的 Excel 資料對應到模板中的文字區塊，並提供查詢接口讓使用者日後能載入、編輯先前儲存的模板。
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ======= Footer（沿用主站） ======= -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p class="footer-name">Tony</p>
+        <p class="footer-role">Front-end Developer & Creator</p>
+    </div>
+</footer>
+
+</body>
+</html>
